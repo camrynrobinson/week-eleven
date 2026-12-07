@@ -50,7 +50,7 @@ final week: two mondays. --> friday class optional
 - retain sufficient rights and apply for open license as required
 - inform publisher of author's obligations and rights when submitting articles for publication
 - ensure peer-reviewed research articles are immediately and freely available in a **trusted Canadian institutional repository**
-- SG's Journal: [Epoiesen](https://epoiesen.carleton.ca/) can no longer publish Canadian articles, because neither he nor the repository being utilized are "trusted" Canadian repo.
+- SG's Journal: [Epoiesen](https://epoiesen.carleton.ca/) can no longer publish Canadian articles, because neither he nor Zenodo (the repository hosting Epoiesen's data) are "trusted" Canadian repo.
 - publishing is a system filled with humans and humans are weird. so publishing is weird.
 
 ## Three Solutions to the Problem of Data Publishing 
