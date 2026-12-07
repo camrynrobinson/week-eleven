@@ -58,5 +58,7 @@ final week: two mondays. --> friday class optional
 - new equilibriums emerge around oligarchies
 - data as atomic units; data as citations to elsewhere; data as records: [opencontext.org](https://opencontext.org/)
 - [tDAR](https://core.tdar.org/) [ads](https://archaeologydataservice.ac.uk/)
-- 
 
+## PDAP
+
+- not everyone can be 'open access' safely, and not everything related to cultural heritage should be necessarily open; but that doesn't mean it should be paywalled, either. 
