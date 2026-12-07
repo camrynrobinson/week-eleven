@@ -14,7 +14,7 @@ final week: two mondays. --> friday class optional
     - shape > content: five paragraph essays you learn to write in middle school (prioritizes general structure rather than information)
 - on archaeological play: encouraging new/different modes of engagement in academia
 
-## Neha Gupta
+## Neha Gupta --> Ethical considerations in Indigenous archaeology
 
 - [CARE principles](https://www-cambridge-org.proxy.library.carleton.ca/core/services/aop-cambridge-core/content/view/D94CDC00AC7FD5E365A28C668C2812AF/S232637682200033Xa.pdf/care_principles_and_the_reuse_sharing_and_curation_of_indigenous_data_in_canadian_archaeology.pdf)
 
